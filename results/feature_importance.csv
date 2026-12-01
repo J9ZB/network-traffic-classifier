@@ -1,0 +1,21 @@
+Feature,Importance
+num__Dst Port,0.119317853202941
+num__Bwd Packets/s,0.038324989574907285
+num__Fwd Packet Length Max,0.031532645133418004
+num__Total Length of Fwd Packet,0.030968298534658663
+cat__dst_port_bucket_well_known,0.028078792160374885
+num__Packet Length Max,0.02766120799937887
+num__Fwd Seg Size Min,0.025952566157370772
+num__Flow IAT Mean,0.022278314431554307
+num__Fwd Packet Length Mean,0.022024660892845445
+num__Fwd IAT Mean,0.02173137001097945
+num__Packet Length Mean,0.020982415441371957
+num__Fwd Segment Size Avg,0.020800278441561536
+num__Fwd Packet Length Std,0.02043174671371836
+num__Average Packet Size,0.01989041607110954
+num__Fwd IAT Max,0.01965888580100748
+num__Total Length of Bwd Packet,0.01922089964742946
+num__Packet Length Std,0.018932894510750326
+num__Flow IAT Std,0.018667891937474194
+num__Flow Packets/s,0.018615040242004156
+num__Flow Duration,0.01852441316876344
